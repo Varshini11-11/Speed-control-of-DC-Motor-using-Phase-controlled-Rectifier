@@ -26,14 +26,18 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 7.	Save the file. 
 8.	Analyze and record your inference.
 
-
 Observation
 
-<img width="777" height="275" alt="image" src="https://github.com/user-attachments/assets/3490d80c-a0d4-4f88-b5b1-6d238f41aa41" />
+<img width="740" height="437" alt="{CE6E5376-0741-47DE-B012-052B58409730}" src="https://github.com/user-attachments/assets/83e6c01e-0a8e-4303-9959-fa0d7d6afacc" />
 
+
+GRAPH
+
+<img width="881" height="532" alt="image" src="https://github.com/user-attachments/assets/37a39b04-3215-463a-bb72-10e39898ac0a" />
 
 
 RESULT.
+
 The Speed Control of DC motor using Phase controlled rectifier is simulated and analyzed successfully.
 
 
